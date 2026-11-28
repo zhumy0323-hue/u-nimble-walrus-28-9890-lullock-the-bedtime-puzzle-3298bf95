@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="960" height="720" aria-label="Lullock puzzle: three slow rings under a night sky"></canvas>
+  <div id="caption" aria-live="polite"></div>
+  <div id="hint">Drag a ring to turn it, slowly. Arrow keys turn the chosen ring. 1 · 2 · 3 choose a ring.</div>
+  <div id="controls">
+    <button id="beginBtn" type="button">Begin</button>
+    <button id="soundBtn" type="button" aria-pressed="true">Sound on</button>
+    <button id="againBtn" type="button" hidden>Begin again</button>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
